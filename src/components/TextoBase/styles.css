@@ -1,0 +1,12 @@
+.texto-estilizado {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  color: #7BD25B;
+  line-height: 1.6;
+  font-size: 1rem;
+  
+}
+.texto-estilizado span {
+  font-weight: bold;
+  color: #7BD25B;
+}

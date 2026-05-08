@@ -1,0 +1,12 @@
+.formulario{
+    height: 80vh !important;
+}
+
+.formulario-ancho{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+}

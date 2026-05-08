@@ -1,0 +1,21 @@
+.cursiva{
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+
+}
+
+.intro{
+    font-weight: 800;
+    text-decoration: underline;
+}
+
+.lista-categorias{
+    list-style-type: none;
+}
+
+.descip-personal{
+    width: 30%;
+    font-size: 1rem;
+}

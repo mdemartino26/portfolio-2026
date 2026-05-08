@@ -1,0 +1,122 @@
+.contacto-section {
+  padding: 100px 0px;
+    background-color: #050a05;
+    width: 100%;
+}
+
+.contacto-container {
+  display: flex;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.contacto-info {
+  flex: 1;
+}
+
+.info-text {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+.links-directos a {
+  display: block;
+  color: #7BD25B;
+  text-decoration: none;
+  margin-bottom: 10px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.contacto-form {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  gap: 20px;
+}
+
+
+.contacto-form input, 
+.contacto-form textarea {
+  background: transparent;
+  border: 1px solid #7BD25B;
+  border-radius: 12px;
+  padding: 15px;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+}
+
+.contacto-form input::placeholder, 
+.contacto-form textarea::placeholder {
+  color: rgba(123, 210, 91, 0.5);
+}
+
+.btn-enviar {
+  align-self: flex-start;
+  padding: 12px 40px;
+  background: transparent;
+  border: 1px solid #7BD25B;
+  border-radius: 50px;
+  color: #7BD25B;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.btn-enviar:hover {
+  background: #7BD25B;
+  color: #050a05;
+  box-shadow: 0 0 20px rgba(123, 210, 91, 0.4);
+}
+
+@media (max-width: 768px) {
+  .contacto-container { flex-direction: column; }
+  .input-group { flex-direction: column; }
+}
+
+.contacto-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 400px; 
+  margin-top: 50px;
+}
+
+.contacto-info {
+  flex: 1;
+}
+
+.contacto-form {
+      flex: 1 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-around;
+}
+
+
+.contacto-form input, 
+.contacto-form textarea {
+  width: 95%;
+  background-color: #1a1a1a !important; 
+  border: 1px solid #7BD25B !important;
+  color: white !important;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.btn-enviar {
+  background-color: #7BD25B;
+  color: #050a05;
+  padding: 15px 30px;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+}

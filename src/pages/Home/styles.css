@@ -1,0 +1,74 @@
+.hero-wrapper {
+  background-color: #050a05; /* Fondo verde bosque muy oscuro */
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centra el wrapper de intro/lista verticalmente */
+  align-items: center;
+  padding: 0 8%;
+}
+
+.descrip-lista {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 90%;
+  margin-bottom: 2rem;
+  height: 50vh;
+  margin-top: auto;
+}
+
+.descip-personal {
+  width: 55%;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #7bd25b;
+  opacity: 0.9;
+}
+
+.cursiva {
+  font-family: "Playfair Display", serif;
+}
+
+.lista-categorias {
+  list-style-type: none;
+  text-align: right;
+  color: #7bd25b;
+  line-height: 2;
+  font-size: 1.1rem;
+}
+
+.hero-scroll-indicator {
+  position: absolute;
+  bottom: 20px;
+  color: #444;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+}
+
+.sobre-mi {
+  padding: 100px 10%;
+  display: flex;
+  flex-direction: row;
+  background-color: #050a05;
+  justify-content: space-around;
+}
+
+.descrip-yo {
+  max-width: 800px;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.descrip-yo span {
+  color: #7bd25b;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(123, 210, 91, 0.3);
+}
