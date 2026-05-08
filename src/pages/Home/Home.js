@@ -76,7 +76,7 @@ const Hero = () => {
         </div>
       </section>
 
-      <section>
+      <section class="formulario-ancho">
         <Form></Form>
       </section>
     </div>
