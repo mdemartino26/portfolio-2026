@@ -76,7 +76,7 @@ const Hero = () => {
         </div>
       </section>
 
-      <section class="formulario-ancho">
+      <section class="formulario-ancho" data-aos="fade-up">
         <Form></Form>
       </section>
     </div>
